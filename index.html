@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blood Bank Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h2 class="logo">🩸 BloodCare</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <section id="home" class="hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>Donate Blood, Save Lives</h1>
+            <p>Smart Blood Bank Management System</p>
+            <button onclick="registerDonor()">Register as Donor</button>
+        </div>
+    </section>
+
+
+    <section id="about" class="section">
+        <h2>About Blood Management</h2>
+        <p>
+            Our system helps manage donor records, blood stock availability, hospital requests, and safe blood distribution efficiently.
+        </p>
+
+        <div class="cards">
+            <div class="card">🩸 Donor Management</div>
+            <div class="card">🏥 Hospital Requests</div>
+            <div class="card">📊 Blood Stock Tracking</div>
+            <div class="card">🔬 Testing Records</div>
+        </div>
+    </section>
+
+
+    <section id="services" class="section dark">
+        <h2>Available Blood Groups</h2>
+
+        <div class="blood-groups">
+            <div class="blood">A+</div>
+            <div class="blood">A-</div>
+            <div class="blood">B+</div>
+            <div class="blood">B-</div>
+            <div class="blood">O+</div>
+            <div class="blood">O-</div>
+            <div class="blood">AB+</div>
+            <div class="blood">AB-</div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="section">
+        <h2>Contact Hospital</h2>
+
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button onclick="sendMessage()">Send Message</button>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
